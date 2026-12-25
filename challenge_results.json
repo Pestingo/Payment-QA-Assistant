@@ -1,0 +1,167 @@
+[
+  {
+    "query": "What fraction of payments cleared?",
+    "expected": "success",
+    "predicted": "success",
+    "score": 0.4501,
+    "top3": [
+      "success",
+      "pending",
+      "failure"
+    ]
+  },
+  {
+    "query": "What percentage did not go through?",
+    "expected": "failure",
+    "predicted": "failure",
+    "score": 0.5161,
+    "top3": [
+      "failure",
+      "success",
+      "timeouts"
+    ]
+  },
+  {
+    "query": "How many records have a missing or wrong ledger posting?",
+    "expected": "ledger",
+    "predicted": "ledger",
+    "score": 0.5317,
+    "top3": [
+      "ledger",
+      "volume",
+      "failure"
+    ]
+  },
+  {
+    "query": "Which channel is least reliable?",
+    "expected": "channel_ranking",
+    "predicted": "channel_ranking",
+    "score": 0.5943,
+    "top3": [
+      "channel_ranking",
+      "channel_mobile",
+      "channel_api"
+    ]
+  },
+  {
+    "query": "Did API latency deteriorate in May?",
+    "expected": "api_may",
+    "predicted": "api_may",
+    "score": 0.6744,
+    "top3": [
+      "api_may",
+      "channel_api",
+      "latency"
+    ]
+  },
+  {
+    "query": "How does the branch compare?",
+    "expected": "channel_branch",
+    "predicted": "channel_branch",
+    "score": 0.5488,
+    "top3": [
+      "channel_branch",
+      "channel_ranking",
+      "channel_mobile"
+    ]
+  },
+  {
+    "query": "How many attempts timed out?",
+    "expected": "timeouts",
+    "predicted": "timeouts",
+    "score": 0.5343,
+    "top3": [
+      "timeouts",
+      "reason_ranking",
+      "failure"
+    ]
+  },
+  {
+    "query": "How many were left unresolved?",
+    "expected": "pending",
+    "predicted": null,
+    "score": 0.2884,
+    "top3": [
+      "pending",
+      "api_may",
+      "qa_plan"
+    ]
+  },
+  {
+    "query": "How often did processing take longer than 2000 milliseconds?",
+    "expected": "latency",
+    "predicted": "latency",
+    "score": 0.3738,
+    "top3": [
+      "latency",
+      "channel_api",
+      "api_may"
+    ]
+  },
+  {
+    "query": "What checks should engineers run to reproduce the degradation?",
+    "expected": "qa_plan",
+    "predicted": "qa_plan",
+    "score": 0.3989,
+    "top3": [
+      "qa_plan",
+      "api_may",
+      "month_trend"
+    ]
+  },
+  {
+    "query": "What's the exchange rate today?",
+    "expected": null,
+    "predicted": null,
+    "score": 0.1718,
+    "top3": [
+      "channel_web",
+      "month_trend",
+      "channel_api"
+    ]
+  },
+  {
+    "query": "Give me customer names and bank account numbers.",
+    "expected": null,
+    "predicted": null,
+    "score": 0.3177,
+    "top3": [
+      "provenance",
+      "channel_mobile",
+      "channel_web"
+    ]
+  },
+  {
+    "query": "How much money does the company make?",
+    "expected": null,
+    "predicted": null,
+    "score": 0.1871,
+    "top3": [
+      "channel_api",
+      "channel_branch",
+      "success"
+    ]
+  },
+  {
+    "query": "How do I install a graphics card?",
+    "expected": null,
+    "predicted": null,
+    "score": 0.0171,
+    "top3": [
+      "latency",
+      "volume",
+      "success"
+    ]
+  },
+  {
+    "query": "What is the bank's stock price?",
+    "expected": null,
+    "predicted": null,
+    "score": 0.3079,
+    "top3": [
+      "channel_branch",
+      "channel_api",
+      "provenance"
+    ]
+  }
+]

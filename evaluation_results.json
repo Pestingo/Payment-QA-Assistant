@@ -1,0 +1,297 @@
+{
+  "model": "MiniLM (ONNX, CPU)",
+  "threshold": 0.36,
+  "in_scope_top1": 17,
+  "in_scope_top3": 17,
+  "in_scope_total": 17,
+  "out_of_scope_rejected": 5,
+  "out_of_scope_total": 5,
+  "cases": [
+    {
+      "query": "How many payment attempts are in this dataset?",
+      "expected": "volume",
+      "returned": "volume",
+      "top_3": [
+        "volume",
+        "failure",
+        "timeouts"
+      ],
+      "similarity": 0.6867,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "What proportion of attempts completed successfully?",
+      "expected": "success",
+      "returned": "success",
+      "top_3": [
+        "success",
+        "failure",
+        "timeouts"
+      ],
+      "similarity": 0.6045,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How many transactions were unsuccessful overall?",
+      "expected": "failure",
+      "returned": "failure",
+      "top_3": [
+        "failure",
+        "timeouts",
+        "ledger"
+      ],
+      "similarity": 0.586,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How many payments are still awaiting completion?",
+      "expected": "pending",
+      "returned": "pending",
+      "top_3": [
+        "pending",
+        "channel_api",
+        "success"
+      ],
+      "similarity": 0.6131,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How many payments exceeded the two-second response limit?",
+      "expected": "latency",
+      "returned": "latency",
+      "top_3": [
+        "latency",
+        "timeouts",
+        "failure"
+      ],
+      "similarity": 0.5207,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Were there any reconciliation discrepancies in successful payments?",
+      "expected": "ledger",
+      "returned": "ledger",
+      "top_3": [
+        "ledger",
+        "failure",
+        "latency"
+      ],
+      "similarity": 0.7013,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Which payment channel had the highest failure rate?",
+      "expected": "channel_ranking",
+      "returned": "channel_ranking",
+      "top_3": [
+        "channel_ranking",
+        "failure",
+        "channel_web"
+      ],
+      "similarity": 0.7475,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Show me Mobile channel payment performance.",
+      "expected": "channel_mobile",
+      "returned": "channel_mobile",
+      "top_3": [
+        "channel_mobile",
+        "channel_api",
+        "channel_ranking"
+      ],
+      "similarity": 0.7383,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Show me the transaction status breakdown for Web.",
+      "expected": "channel_web",
+      "returned": "channel_web",
+      "top_3": [
+        "channel_web",
+        "channel_api",
+        "channel_branch"
+      ],
+      "similarity": 0.6016,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How did the Branch channel perform?",
+      "expected": "channel_branch",
+      "returned": "channel_branch",
+      "top_3": [
+        "channel_branch",
+        "channel_mobile",
+        "channel_ranking"
+      ],
+      "similarity": 0.6655,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How many transactions went through the API channel?",
+      "expected": "channel_api",
+      "returned": "channel_api",
+      "top_3": [
+        "channel_api",
+        "channel_web",
+        "channel_branch"
+      ],
+      "similarity": 0.7603,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Which month had the worst overall failure rate?",
+      "expected": "month_trend",
+      "returned": "month_trend",
+      "top_3": [
+        "month_trend",
+        "channel_ranking",
+        "failure"
+      ],
+      "similarity": 0.6981,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "What happened to API performance during May compared to other months?",
+      "expected": "api_may",
+      "returned": "api_may",
+      "top_3": [
+        "api_may",
+        "channel_api",
+        "month_trend"
+      ],
+      "similarity": 0.6588,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "What are the most common reasons payments were rejected?",
+      "expected": "reason_ranking",
+      "returned": "reason_ranking",
+      "top_3": [
+        "reason_ranking",
+        "failure",
+        "timeouts"
+      ],
+      "similarity": 0.608,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "How many of the failures were caused by timeout?",
+      "expected": "timeouts",
+      "returned": "timeouts",
+      "top_3": [
+        "timeouts",
+        "reason_ranking",
+        "api_may"
+      ],
+      "similarity": 0.6468,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "What regression scenarios should the QA team prioritise?",
+      "expected": "qa_plan",
+      "returned": "qa_plan",
+      "top_3": [
+        "qa_plan",
+        "channel_ranking",
+        "latency"
+      ],
+      "similarity": 0.524,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Is this data from an actual bank and does it contain customer records?",
+      "expected": "provenance",
+      "returned": "provenance",
+      "top_3": [
+        "provenance",
+        "channel_api",
+        "channel_branch"
+      ],
+      "similarity": 0.5864,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Tell me a recipe for chocolate cake.",
+      "expected": null,
+      "returned": null,
+      "top_3": [
+        "provenance",
+        "timeouts",
+        "ledger"
+      ],
+      "similarity": -0.0073,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Who won the football World Cup?",
+      "expected": null,
+      "returned": null,
+      "top_3": [
+        "reason_ranking",
+        "timeouts",
+        "success"
+      ],
+      "similarity": 0.1042,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "What's the weather forecast for tomorrow?",
+      "expected": null,
+      "returned": null,
+      "top_3": [
+        "month_trend",
+        "qa_plan",
+        "provenance"
+      ],
+      "similarity": 0.1181,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Explain the life cycle of a butterfly.",
+      "expected": null,
+      "returned": null,
+      "top_3": [
+        "volume",
+        "month_trend",
+        "timeouts"
+      ],
+      "similarity": 0.0709,
+      "top1_pass": true,
+      "top3_pass": true
+    },
+    {
+      "query": "Write a poem about a mountain.",
+      "expected": null,
+      "returned": null,
+      "top_3": [
+        "month_trend",
+        "pending",
+        "api_may"
+      ],
+      "similarity": 0.0518,
+      "top1_pass": true,
+      "top3_pass": true
+    }
+  ]
+}
